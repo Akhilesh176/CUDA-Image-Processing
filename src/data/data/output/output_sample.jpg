@@ -1,0 +1,11 @@
+mkdir: cannot create directory ‘input’: File exists
+--2026-04-30 11:16:25--  https://raw.githubusercontent.com/opencv/opencv/master/samples/data/lena.jpg
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.108.133, 185.199.109.133, 185.199.110.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.108.133|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 91814 (90K) [image/jpeg]
+Saving to: ‘input/lena.jpg’
+
+lena.jpg            100%[===================>]  89.66K  --.-KB/s    in 0.01s   
+
+2026-04-30 11:16:25 (9.00 MB/s) - ‘input/lena.jpg’ saved [91814/91814]
