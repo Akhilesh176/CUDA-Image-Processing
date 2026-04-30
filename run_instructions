@@ -1,0 +1,9 @@
+1. Open Google Colab
+2. Enable GPU (Runtime → Change runtime type → GPU)
+3. Upload project files or clone repo
+4. Install OpenCV:
+   apt-get install -y libopencv-dev pkg-config
+5. Compile:
+   nvcc main.cu -o program `pkg-config --cflags --libs opencv4`
+6. Run:
+   ./program
