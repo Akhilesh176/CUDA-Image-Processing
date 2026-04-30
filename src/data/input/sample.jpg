@@ -1,0 +1,2 @@
+!for i in {1..120}; do cp input/lena.jpg input/img_$i.jpg; done
+!ls input | wc -l
